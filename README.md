@@ -5,6 +5,16 @@
 - 💬 Dou muito valor a troca de conhecimentos
 - 📫 Entre em contato no email: mauriciomikulski.dev@gmail.com
 
+## Projeto em destaque
+
+### [Cidade de Todo Mundo](https://github.com/mauriciomikulski/cidade-de-todo-mundo)
+
+Puzzle de acessibilidade urbana, feito em Angular e TypeScript. Com um orçamento limitado, você melhora um bairro para que todos os moradores consigam chegar ao destino a tempo.
+
+O projeto é de código aberto. Você pode propor uma fase, testar o jogo com teclado ou leitor de tela e contribuir com código ou documentação.
+
+[Jogar no navegador](https://mauriciomikulski.github.io/cidade-de-todo-mundo/) · [Ideias para contribuir](https://github.com/mauriciomikulski/cidade-de-todo-mundo/blob/main/CONTRIBUTION_IDEAS.md)
+
 <div>
   <a href="https://github.com/mauriciomikulski">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mauriciomikulski&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
